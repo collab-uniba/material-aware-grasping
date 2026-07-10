@@ -1,0 +1,43 @@
+# === Dati pesanti (mai in git — scaricare/rigenerare da ShapeNet/ACRONYM) ===
+dataset/
+*.h5
+*.binvox
+*.npy
+*.npz
+*.parquet
+*.pt
+*.pth
+*.joblib
+data/processed/          # feature rigenerabili; data/splits/folds.csv resta tracciato
+
+# === Cache e output degli esperimenti (rigenerabili) ===
+cache/
+outputs/
+wandb/
+
+# === Ambiente Python ===
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.python-version
+
+# === Binari di presentazione (rigenerabili da presentation/build_ppt.py) ===
+presentation/*.pdf
+presentation/*.pptx
+
+# === Archivi / OS / editor ===
+*.zip
+*.tar.gz
+.DS_Store
+.idea/
+.vscode/
+MUJOCO_LOG.TXT
+
+# === Non nel repo di codice (vivono altrove / non ridistribuiti) ===
+paper/
+presentation/
+data/
+examples/
+REGISTRO_ESPERIMENTI.csv
